@@ -1,0 +1,696 @@
+
+/* =========================================
+   RESET
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   GLOBAL STYLING
+   ========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+
+    color: #172033;
+
+    background-color: #f5f7fa;
+}
+
+
+/* =========================================
+   MAIN ADMISSION SECTION
+   ========================================= */
+
+#admission {
+    min-height: 100vh;
+
+    padding: 90px 6%;
+
+    display: flex;
+    align-items: center;
+
+    /*
+       Very subtle background.
+       This keeps the design professional
+       instead of making it look too decorative.
+    */
+    background:
+        linear-gradient(
+            135deg,
+            #f7f9fc 0%,
+            #eef3f9 100%
+        );
+}
+
+
+/* Main content wrapper */
+
+.admission-container {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.15fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+/* =========================================
+   LEFT INTRODUCTION
+   ========================================= */
+
+.admission-intro {
+    padding: 20px 0;
+}
+
+
+/* Small heading */
+
+.section-label {
+    display: inline-block;
+
+    color: #1d5fa7;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+}
+
+
+/* Main heading */
+
+.admission-intro h1 {
+    max-width: 520px;
+
+    font-size: clamp(42px, 5vw, 64px);
+
+    line-height: 1.08;
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+
+    color: #101828;
+
+    margin-bottom: 25px;
+}
+
+
+/* Blue heading portion */
+
+.admission-intro h1 span {
+    color: #1d5fa7;
+}
+
+
+/* Introduction paragraph */
+
+.intro-text {
+    max-width: 500px;
+
+    color: #667085;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 32px;
+}
+
+
+/* Horizontal divider */
+
+.intro-divider {
+    width: 60px;
+
+    height: 3px;
+
+    background-color: #1d5fa7;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   INFORMATION STEPS
+   ========================================= */
+
+.intro-details {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+
+.detail-item {
+    display: flex;
+
+    gap: 18px;
+}
+
+
+/* Number */
+
+.detail-number {
+    min-width: 40px;
+
+    height: 40px;
+
+    border: 1px solid #d5dce6;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #1d5fa7;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    background-color: #ffffff;
+}
+
+
+/* Step heading */
+
+.detail-item h3 {
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #25324a;
+
+    margin-bottom: 5px;
+}
+
+
+/* Step paragraph */
+
+.detail-item p {
+    max-width: 350px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    color: #7b8494;
+}
+
+
+/* =========================================
+   FORM CARD
+   ========================================= */
+
+.form-card {
+    background-color: #ffffff;
+
+    border: 1px solid #e4e8ee;
+
+    border-radius: 16px;
+
+    padding: 45px;
+
+    /*
+       Soft professional shadow.
+    */
+    box-shadow:
+        0 20px 50px rgba(16, 24, 40, 0.08);
+}
+
+
+/* =========================================
+   FORM HEADER
+   ========================================= */
+
+.form-header {
+    padding-bottom: 28px;
+
+    margin-bottom: 28px;
+
+    border-bottom: 1px solid #edf0f4;
+}
+
+
+.form-label {
+    color: #1d5fa7;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    margin-bottom: 9px;
+}
+
+
+.form-header h2 {
+    color: #101828;
+
+    font-size: 29px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.7px;
+
+    margin-bottom: 8px;
+}
+
+
+.form-header > p:last-child {
+    color: #7b8494;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FORM ROWS
+   ========================================= */
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   FORM GROUP
+   ========================================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+
+/* Labels */
+
+.form-group label {
+    display: block;
+
+    color: #344054;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+
+/* Required star */
+
+.form-group label span {
+    color: #c0392b;
+}
+
+
+/* =========================================
+   INPUTS AND SELECT
+   ========================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    border: 1px solid #d7dde5;
+
+    border-radius: 7px;
+
+    background-color: #ffffff;
+
+    color: #172033;
+
+    font-family: "Inter", Arial, sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+
+/* Text inputs and select */
+
+.form-group input,
+.form-group select {
+    height: 49px;
+
+    padding: 0 14px;
+}
+
+
+/* Textarea */
+
+.form-group textarea {
+    padding: 14px;
+
+    min-height: 135px;
+
+    line-height: 1.6;
+
+    resize: vertical;
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a0a8b5;
+}
+
+
+/* Select placeholder */
+
+.form-group select {
+    color: #667085;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   FOCUS STATE
+   ========================================= */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1d5fa7;
+
+    background-color: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(29, 95, 167, 0.10);
+}
+
+
+/* =========================================
+   FORM FOOTER
+   ========================================= */
+
+.form-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+
+/* Required fields text */
+
+.form-footer p {
+    color: #98a2b3;
+
+    font-size: 11px;
+}
+
+
+.required-mark {
+    color: #c0392b;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+   ========================================= */
+
+.form-footer button {
+    width: 200px;
+    height: 49px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: #1d5fa7;
+    color: #ffffff;
+
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Button hover */
+
+.form-footer button:hover {
+    background-color: #174d89;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px rgba(29, 95, 167, 0.22);
+}
+
+
+/* Arrow */
+
+.button-arrow {
+    font-size: 18px;
+
+    transition: transform 0.2s ease;
+}
+
+
+.form-footer button:hover .button-arrow {
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   PRIVACY NOTICE
+   ========================================= */
+
+.privacy-notice {
+    margin-top: 24px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #edf0f4;
+
+    text-align: center;
+
+    color: #98a2b3;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+    #admission {
+        padding: 70px 5%;
+    }
+
+
+    .admission-container {
+        grid-template-columns: 1fr;
+
+        max-width: 750px;
+
+        gap: 50px;
+    }
+
+
+    .admission-intro {
+        text-align: center;
+    }
+
+
+    .admission-intro h1,
+    .intro-text {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .intro-divider {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .intro-details {
+        max-width: 500px;
+
+        margin: 0 auto;
+
+        text-align: left;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 650px) {
+
+    #admission {
+        padding: 45px 16px;
+    }
+
+
+    .admission-container {
+        gap: 35px;
+    }
+
+
+    .admission-intro {
+        padding: 0;
+    }
+
+
+    .admission-intro h1 {
+        font-size: 40px;
+
+        letter-spacing: -1.5px;
+    }
+
+
+    .intro-text {
+        font-size: 14px;
+    }
+
+
+    .form-card {
+        padding: 28px 22px;
+
+        border-radius: 12px;
+    }
+
+
+    .form-header {
+        padding-bottom: 22px;
+
+        margin-bottom: 22px;
+    }
+
+
+    .form-header h2 {
+        font-size: 25px;
+    }
+
+
+    /*
+       On mobile, the two-column rows
+       become single-column rows.
+    */
+    .form-row {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+
+    .form-footer {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .form-footer button {
+        width: 100%;
+    }
+
+
+    .form-footer p {
+        order: 2;
+
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 400px) {
+
+    .admission-intro h1 {
+        font-size: 34px;
+    }
+
+
+    .form-card {
+        padding: 24px 18px;
+    }
+
+
+    .form-header h2 {
+        font-size: 23px;
+    }
+
+
+    .detail-item {
+        gap: 12px;
+    }
+
+
+    .detail-number {
+        min-width: 35px;
+
+        height: 35px;
+    }
+}

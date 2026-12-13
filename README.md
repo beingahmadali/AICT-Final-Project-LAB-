@@ -11,7 +11,7 @@
 | :------------ | :------------------ | :--------------- | :------------------------------------------------- |
 | **Team Lead** | Muhammad Ahmad Ali  | `[Your Roll No]` | [@beingahmadali](https://github.com/beingahmadali) |
 | **Member**    | Muhammad Momin Khan | `[Roll No]`      | `[@Username]`                                      |
-| **Member**    | Irtaza Husnain      | `[Roll No]`      | `[@Username]`                                      |
+| **Member**    | Irtiza Husnain      |     2601625      | [@IrtizaHusnain](https://github.com/IrtizaHusnain)|
 
 ---
 

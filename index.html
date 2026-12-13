@@ -1,127 +1,170 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore creative technology programs blending design, computing, and emerging media.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore creative technology programs blending design, computing, and emerging media."
+    />
     <title>CTD</title>
-    <link rel="icon" href="images/au-logo.png" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="icon" href="images/au-logo.png" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header class="site-header">
-        <div class="navbar container">
-            <a class="brand" href="#home" aria-label="Creative Technology Department, Air University home">
-                <img class="brand-logo" src="images/au-logo.png" alt="Air University logo">
-                <span class="brand-name">Creative Technology Department<span>Air University</span></span>
-            </a>
+      <div class="navbar container">
+        <a
+          class="brand"
+          href="#home"
+          aria-label="Creative Technology Department, Air University home"
+        >
+          <img
+            class="brand-logo"
+            src="images/au-logo.png"
+            alt="Air University logo"
+          />
+          <span class="brand-name"
+            >Creative Technology Department<span>Air University</span></span
+          >
+        </a>
 
-            <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu">
-            <label class="menu-button" for="menu-toggle" aria-hidden="true">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
+        <input
+          class="menu-toggle"
+          type="checkbox"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+        />
+        <label class="menu-button" for="menu-toggle" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-            <nav class="nav-links" aria-label="Main navigation">
-                <a href="#home">Home</a>
-                <a href="#programs">Programs</a>
-                <a href="faculty.html#faculty">Faculty</a>
-                <a href="#admission">Admission</a>
-            </nav>
-        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#programs">Programs</a>
+          <a href="faculty.html#faculty">Faculty</a>
+          <a href="/form.html">Admission</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-        <section class="hero" id="home">
-            <div class="hero-content container">
-                <p class="eyebrow"><span class="eyebrow-dot"></span> Ideas meet innovation</p>
-                <h1>Make what’s next.<br><span>Make it meaningful.</span></h1>
-                <p class="hero-description">
-                    Welcome to the Creative Technology Department, where imagination and technology
-                    come together. Explore new ways to design, build, and shape the digital world.
+      <section class="hero" id="home">
+        <div class="hero-content container">
+          <p class="eyebrow">
+            <span class="eyebrow-dot"></span> Ideas meet innovation
+          </p>
+          <h1>Make what’s next.<br /><span>Make it meaningful.</span></h1>
+          <p class="hero-description">
+            Welcome to the Creative Technology Department, where imagination and
+            technology come together. Explore new ways to design, build, and
+            shape the digital world.
+          </p>
+          <a class="button button-primary" href="#programs"
+            >Explore our programs <span aria-hidden="true">↘</span></a
+          >
+          <div class="hero-note" aria-hidden="true">
+            <span class="note-line"></span>
+            <span>Think boldly. Create freely.</span>
+          </div>
+        </div>
+        <div class="hero-bottom container" aria-hidden="true">
+          <span>01 / 03</span>
+          <span class="hero-bottom-line"></span>
+          <!-- <span>Curiosity starts here</span> -->
+        </div>
+      </section>
+
+      <section class="programs section-padding" id="programs">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow section-eyebrow">Find your direction</p>
+              <h2>Programs built for<br /><span>what’s next.</span></h2>
+            </div>
+            <p class="section-intro">
+              Bring your ideas to life with hands-on learning across creative
+              disciplines and emerging technologies.
+            </p>
+          </div>
+
+          <div class="program-grid">
+            <article class="program-card">
+              <div class="program-image">
+                <img
+                  src="images/ctd-img.png"
+                  alt="Students collaborating on a creative technology project"
+                />
+                <span class="image-index">01</span>
+                <span class="image-caption">IDEAS IN MOTION</span>
+              </div>
+              <div class="program-copy">
+                <p class="program-type">CREATIVE PRACTICE</p>
+                <h3>BS Creative Technologies</h3>
+                <p>
+                  Combine design thinking, digital tools, and creative
+                  problem-solving to build experiences that matter.
                 </p>
-                <a class="button button-primary" href="#programs">Explore our programs <span aria-hidden="true">↘</span></a>
-                <div class="hero-note" aria-hidden="true">
-                    <span class="note-line"></span>
-                    <span>Think boldly. Create freely.</span>
-                </div>
-            </div>
-            <div class="hero-bottom container" aria-hidden="true">
-                <span>01 / 03</span>
-                <span class="hero-bottom-line"></span>
-                <span>Curiosity starts here</span>
-            </div>
-        </section>
+                <a class="program-link" href="#admission"
+                  >Discover the program <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
 
-        <section class="programs section-padding" id="programs">
-            <div class="container">
-                <div class="section-heading">
-                    <div>
-                        <p class="eyebrow section-eyebrow">Find your direction</p>
-                        <h2>Programs built for<br><span>what’s next.</span></h2>
-                    </div>
-                    <p class="section-intro">
-                        Bring your ideas to life with hands-on learning across creative disciplines
-                        and emerging technologies.
-                    </p>
-                </div>
+            <article class="program-card">
+              <div class="program-image">
+                <img
+                  src="images/au-campus.jpg"
+                  alt="A game design scene featuring an interactive digital world"
+                />
+                <span class="image-index">02</span>
+                <span class="image-caption">PLAY YOUR WAY</span>
+              </div>
+              <div class="program-copy">
+                <p class="program-type">INTERACTIVE WORLDS</p>
+                <h3>BS Game Design &amp; Multimedia</h3>
+                <p>
+                  Design immersive games and multimedia experiences through
+                  storytelling, art, and interactive technology.
+                </p>
+                <a class="program-link" href="#admission"
+                  >Discover the program <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
 
-                <div class="program-grid">
-                    <article class="program-card">
-                        <div class="program-image image-creative" role="img" aria-label="Abstract colorful creative shapes">
-                            <span class="image-index">01</span>
-                            <span class="creative-shape shape-circle"></span>
-                            <span class="creative-shape shape-square"></span>
-                            <span class="creative-shape shape-ring"></span>
-                            <span class="image-caption">IDEAS IN MOTION</span>
-                        </div>
-                        <div class="program-copy">  
-                            <p class="program-type">CREATIVE PRACTICE</p>
-                            <h3>BS Creative Technologies</h3>
-                            <p>Combine design thinking, digital tools, and creative problem-solving to build experiences that matter.</p>
-                            <a class="program-link" href="#admission">Discover the program <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-
-                    <article class="program-card">
-                        <div class="program-image image-game" role="img" aria-label="Abstract game design-inspired artwork">
-                            <span class="image-index">02</span>
-                            <span class="game-cube cube-one"></span>
-                            <span class="game-cube cube-two"></span>
-                            <span class="game-cube cube-three"></span>
-                            <span class="image-caption">PLAY YOUR WAY</span>
-                        </div>
-                        <div class="program-copy">
-                            <p class="program-type">INTERACTIVE WORLDS</p>
-                            <h3>BS Game Design &amp; Multimedia</h3>
-                            <p>Design immersive games and multimedia experiences through storytelling, art, and interactive technology.</p>
-                            <a class="program-link" href="#admission">Discover the program <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-
-                    <article class="program-card">
-                        <div class="program-image image-media" role="img" aria-label="Abstract digital media and AI-inspired artwork">
-                            <span class="image-index">03</span>
-                            <span class="media-sun"></span>
-                            <span class="media-wave wave-one"></span>
-                            <span class="media-wave wave-two"></span>
-                            <span class="image-caption">REIMAGINE REALITY</span>
-                        </div>
-                        <div class="program-copy">
-                            <p class="program-type">MEDIA &amp; INTELLIGENCE</p>
-                            <h3>BS Digital Media &amp; AI</h3>
-                            <p>Explore the intersection of digital storytelling, intelligent systems, and the next generation of media.</p>
-                            <a class="program-link" href="#admission">Discover the program <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
+            <article class="program-card">
+              <div class="program-image">
+                <img
+                  src="images/au-campus.jpg"
+                  alt="Digital media artwork created with artificial intelligence"
+                />
+                <span class="image-index">03</span>
+                <span class="image-caption">REIMAGINE REALITY</span>
+              </div>
+              <div class="program-copy">
+                <p class="program-type">MEDIA &amp; INTELLIGENCE</p>
+                <h3>BS Digital Media &amp; AI</h3>
+                <p>
+                  Explore the intersection of digital storytelling, intelligent
+                  systems, and the next generation of media.
+                </p>
+                <a class="program-link" href="#admission"
+                  >Discover the program <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
-</body>
+  </body>
 </html>

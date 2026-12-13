@@ -7,11 +7,14 @@
 
 ## 👥 Group Members
 
-| Role          | Name                | Roll Number      | GitHub Username                                    |
-| :------------ | :------------------ | :--------------- | :------------------------------------------------- |
-| **Team Lead** | Muhammad Ahmad Ali  | `[Your Roll No]` | [@beingahmadali](https://github.com/beingahmadali) |
-| **Member**    | Muhammad Momin Khan | `[Roll No]`      | `[@Username]`                                      |
-| **Member**    | Irtiza Husnain      |     2601625      | [@IrtizaHusnain](https://github.com/IrtizaHusnain)|
+| Role | Name | Roll Number | GitHub Username |
+| :--- | :--- | :---------- | :-------------- |
+
+# | **Team Lead** | Muhammad Ahmad Ali | 2601616 | [@beingahmadali](https://github.com/beingahmadali) |
+
+| **Team Lead** | Muhammad Ahmad Ali | 2601616 | [@beingahmadali](https://github.com/beingahmadali) |
+| **Member** | Muhammad Momin Khan | 2601630 | [@imominkhan](https://github.com/imominkhan) |
+| **Member** | Irtiza Husnain | 2601625 | [@IrtizaHusnain](https://github.com/IrtizaHusnain) |
 
 ---
 

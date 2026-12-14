@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore degree details, courses, technologies, and career pathways in the Creative Technology Department at Air University."
+    />
+    <meta name="theme-color" content="#003366" />
+    <title>Program Details | Creative Technology Department</title>
+    <link rel="icon" href="images/au-logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="program-details.css" />
+    <script src="program-details.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="navbar container">
+        <a
+          class="brand"
+          href="index.html#home"
+          aria-label="Creative Technology Department, Air University home"
+        >
+          <img
+            class="brand-logo"
+            src="images/au-logo.png"
+            alt="Air University logo"
+          />
+          <span class="brand-name">
+            Creative Technology Department
+            <span>Air University</span>
+          </span>
+        </a>
+
+        <input
+          class="menu-toggle"
+          type="checkbox"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-controls="primary-navigation"
+        />
+        <label class="menu-button" for="menu-toggle" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav
+          class="nav-links"
+          id="primary-navigation"
+          aria-label="Main navigation"
+        >
+          <a href="index.html#home">Home</a>
+          <a href="index.html#programs" aria-current="page">Programs</a>
+          <a href="faculty.html#faculty">Faculty</a>
+          <a href="form.html#admission">Admissions</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="program-hero" aria-labelledby="program-title">
+        <div class="container program-hero-content">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html#home">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="index.html#programs">Programs</a>
+            <span aria-hidden="true">/</span>
+            <span id="breadcrumb-title">Program details</span>
+          </nav>
+
+          <div class="program-hero-copy">
+            <p class="program-category" id="program-category">Undergraduate degree</p>
+            <h1 id="program-title">Explore our creative technology programs</h1>
+            <p class="program-hero-description" id="program-tagline">
+              Discover a degree built around creative practice, technology,
+              and hands-on learning.
+            </p>
+            <div class="program-facts" aria-label="Program information">
+              <p><strong>Duration</strong><span>4 Years / 8 Semesters</span></p>
+              <p><strong>Credit Hours</strong><span>130+ Cr. Hrs.</span></p>
+            </div>
+            <a class="button button-primary apply-button" href="form.html#admission">
+              Apply Now <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-section overview-section">
+        <div class="container overview-layout">
+          <div>
+            <p class="eyebrow details-eyebrow">The learning experience</p>
+            <h2>Make ideas<br /><span>work in the world.</span></h2>
+          </div>
+          <div class="overview-copy">
+            <p id="program-overview"></p>
+            <p id="program-culture"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-section technology-section">
+        <div class="container">
+          <div class="details-heading">
+            <p class="eyebrow details-eyebrow">Tools for making</p>
+            <h2>Core technologies <span>&amp; tools</span></h2>
+            <p>
+              Build practical fluency with tools selected to support the
+              program’s creative and technical work.
+            </p>
+          </div>
+          <div class="technology-grid" id="technology-grid"></div>
+        </div>
+      </section>
+
+      <section class="details-section roadmap-section">
+        <div class="container">
+          <div class="details-heading">
+            <p class="eyebrow details-eyebrow">Your learning journey</p>
+            <h2>Semester roadmap</h2>
+            <p>
+              Progress from foundations to specialist practice and a final-year
+              studio project. This is an illustrative roadmap; consult the
+              University for the approved study plan.
+            </p>
+          </div>
+          <div class="roadmap-list" id="roadmap-list"></div>
+        </div>
+      </section>
+
+      <section class="details-section pathways-section">
+        <div class="container">
+          <div class="details-heading">
+            <p class="eyebrow details-eyebrow">After graduation</p>
+            <h2>Pathways to <span>what’s next.</span></h2>
+          </div>
+          <div class="career-grid" id="career-grid"></div>
+          <div class="lab-panel">
+            <div>
+              <p class="eyebrow details-eyebrow">Learn by doing</p>
+              <h3>Studio culture &amp; facilities</h3>
+              <p id="lab-intro"></p>
+            </div>
+            <div class="lab-grid" id="lab-grid"></div>
+          </div>
+          <a class="back-programs-link" href="index.html#programs">
+            <span aria-hidden="true">←</span> Back to All Programs
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container site-footer-content">
+        <a
+          class="site-footer-brand"
+          href="index.html#home"
+          aria-label="Creative Technology Department home"
+        >
+          <img src="images/au-logo.png" alt="" />
+          <span>Creative Technology Department<br />Air University</span>
+        </a>
+        <p>
+          Explore your next creative direction.
+          <a href="form.html#admission">Contact Admissions</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

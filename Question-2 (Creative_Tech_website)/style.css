@@ -38,7 +38,7 @@ a {
   margin: 0 auto;
 }
 
-.site-header {
+.site-header   {
   position: sticky;
   z-index: 10;
   top: 0;

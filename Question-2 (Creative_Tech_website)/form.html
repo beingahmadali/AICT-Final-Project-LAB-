@@ -3,12 +3,10 @@
   <head>
     <meta charset="UTF-8" />
 
-    <!-- Makes the website responsive on different screen sizes -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Admission Inquiry | University</title>
 
-    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,11 +14,50 @@
       rel="stylesheet"
     />
 
-    <!-- Admission form stylesheet -->
+    <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="form.css" />
   </head>
 
   <body>
+    <header class="site-header">
+      <div class="navbar container">
+        <a
+          class="brand"
+          href="index.html#home"
+          aria-label="Creative Technology Department, Air University home"
+        >
+          <img
+            class="brand-logo"
+            src="images/au-logo.png"
+            alt="Air University logo"
+          />
+          <span class="brand-name"
+            >Creative Technology Department<span>Air University</span></span
+          >
+        </a>
+
+        <input
+          class="menu-toggle"
+          type="checkbox"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+        />
+        <label class="menu-button" for="menu-toggle" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#programs">Programs</a>
+          <a href="faculty.html">Faculty</a>
+          <a href="form.html#admission" aria-current="page">Admission</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
     <!-- =========================================
          ADMISSION SECTION
          Navbar can link directly to #admission
